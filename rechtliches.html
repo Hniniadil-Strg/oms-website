@@ -23,6 +23,31 @@
   p{color:var(--ink2)}
   footer{background:var(--navy);color:#93A3B8;padding:32px 0;font-size:.85rem}
   footer a{color:#D98A5F;text-decoration:none}
+
+/* === Mobile-Fix 10.08.2026: kein horizontales Scrollen, Header umbruchfaehig === */
+html,body{max-width:100%;overflow-x:hidden}
+*,*::before,*::after{box-sizing:border-box}
+img,video,svg,iframe{max-width:100%;height:auto}
+@media(max-width:860px){
+  html{font-size:17px}
+  .wrap{padding:0 18px}
+  nav .wrap{height:auto;flex-wrap:wrap;gap:8px 14px;padding-top:10px;padding-bottom:10px;justify-content:center}
+  nav img{height:44px;padding:5px 10px;flex:0 0 auto}
+  nav .wrap>a{flex:0 0 auto;font-size:.8rem!important;white-space:nowrap}
+  .lang{margin-left:0;width:100%;justify-content:center;flex-wrap:wrap;gap:6px}
+  .lang button{padding:5px 11px;font-size:.72rem}
+  .cta,.cta.ghost2{display:block;width:100%;text-align:center;margin-left:0;margin-bottom:10px}
+  footer .wrap{flex-direction:column;gap:14px}
+  h1{font-size:1.85rem}h2{font-size:1.45rem}
+  table{display:block;overflow-x:auto;white-space:normal}
+}
+@media(max-width:420px){
+  html{font-size:16px}
+  .wrap{padding:0 14px}
+  nav img{height:38px}
+  nav .wrap>a{font-size:.74rem!important}
+  .lang button{padding:4px 9px;font-size:.68rem}
+}
 </style>
 </head>
 <body>
